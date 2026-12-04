@@ -64,7 +64,7 @@ Cada nova alteração enviada ao GitHub é publicada automaticamente.
 | Endereço | seção `id="contato"` no `index.html` |
 | Missão, visão e valores | seções `id="sobre"` e `id="valores"` no `index.html` |
 | Foto da clínica | bloco verde com o logo, na seção `id="inicio"` |
-| Fotos do Spa na Festa | substitua os arquivos em `assets/img/` mantendo os nomes |
+| Foto da recepção | veja a seção "Foto da recepção" abaixo |
 
 Dica: use fotos em JPG ou WebP com até 1600 px de largura para o site carregar rápido.
 
@@ -77,3 +77,16 @@ Dica: use fotos em JPG ou WebP com até 1600 px de largura para o site carregar 
 - Dourado Claro `#D9BE86` (textos sobre o verde)
 - Marfim `#F6F1E8` e Areia `#EFE6D6` (fundos)
 - Fontes: Cormorant Garamond (títulos) e Montserrat (textos), via Google Fonts
+
+## Foto da recepção
+
+O bloco verde com o logo, ao lado do título "Cuidado que transforma", foi pensado para receber a foto da recepção.
+
+1. Salve a foto como `assets/img/recepcao.jpg` (horizontal ou quadrada, cerca de 1600 px de largura).
+2. No `index.html`, procure `alt="Logo Essência"` e troque a linha inteira da imagem por:
+
+```html
+<img src="assets/img/recepcao.jpg" alt="Recepção da Essência Podologia & Clínica no Center 1 Alphaville" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+```
+
+3. Envie as alterações ao GitHub. A Vercel publica sozinha.
