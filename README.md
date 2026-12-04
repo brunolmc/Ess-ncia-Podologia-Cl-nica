@@ -63,8 +63,7 @@ Cada nova alteração enviada ao GitHub é publicada automaticamente.
 | WhatsApp | procure `5531993500512` no `index.html` e no `404.html` |
 | Endereço | seção `id="contato"` no `index.html` |
 | Missão, visão e valores | seções `id="sobre"` e `id="valores"` no `index.html` |
-| Foto da clínica | bloco verde com o logo, na seção `id="inicio"` |
-| Foto da recepção | veja a seção "Foto da recepção" abaixo |
+| Fotos | veja a seção "Fotos" abaixo |
 
 Dica: use fotos em JPG ou WebP com até 1600 px de largura para o site carregar rápido.
 
@@ -78,15 +77,11 @@ Dica: use fotos em JPG ou WebP com até 1600 px de largura para o site carregar 
 - Marfim `#F6F1E8` e Areia `#EFE6D6` (fundos)
 - Fontes: Cormorant Garamond (títulos) e Montserrat (textos), via Google Fonts
 
-## Foto da recepção
+## Fotos
 
-O bloco verde com o logo, ao lado do título "Cuidado que transforma", foi pensado para receber a foto da recepção.
+As fotos ficam em `assets/img/`:
 
-1. Salve a foto como `assets/img/recepcao.jpg` (horizontal ou quadrada, cerca de 1600 px de largura).
-2. No `index.html`, procure `alt="Logo Essência"` e troque a linha inteira da imagem por:
+- `recepcao.jpg`: recepção no Center 1 Alphaville (topo do site)
+- `evento-ambiente.jpg`, `evento-cuidado.jpg`, `evento-detalhe.jpg`: seção Empresas e eventos
 
-```html
-<img src="assets/img/recepcao.jpg" alt="Recepção da Essência Podologia & Clínica no Center 1 Alphaville" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
-```
-
-3. Envie as alterações ao GitHub. A Vercel publica sozinha.
+Para trocar uma foto, substitua o arquivo mantendo o mesmo nome. Use JPG com até 1600 px no lado maior.
