@@ -62,7 +62,7 @@ Cada nova alteração enviada ao GitHub é publicada automaticamente.
 |---|---|
 | WhatsApp | procure `5531993500512` no `index.html` e no `404.html` |
 | Endereço | seção `id="contato"` no `index.html` |
-| Fotos da equipe | troque os blocos verdes com o símbolo, na seção `id="equipe"`, por `<img src="assets/img/natali.jpg" ...>` |
+| Missão, visão e valores | seções `id="sobre"` e `id="valores"` no `index.html` |
 | Foto da clínica | bloco verde com o logo, na seção `id="inicio"` |
 | Fotos do Spa na Festa | substitua os arquivos em `assets/img/` mantendo os nomes |
 
